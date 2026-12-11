@@ -1,0 +1,48 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedido - Café 3Potra's</title>
+<style>
+body { margin: 0; background-color: #fff0f5; color: #8b1e55; font-family: Verdana; text-align: center; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding: 15px; background-color: #8b1e55; }
+nav a { color: #8b1e55; background-color: #ffd1e3; padding: 10px 18px; border-radius: 20px; text-decoration: none; }
+nav a:hover { background-color: white; }
+main { max-width: 850px; margin: auto; padding: 20px; }
+button { background-color: #e75a97; color: white; border: none; padding: 10px 18px; border-radius: 20px; cursor: pointer; }
+img { max-width: 100%; border-radius: 12px; }
+input { width: 60px; padding: 6px; }
+section { max-width: 280px; margin: 20px auto; padding: 15px; background-color: white; border: 2px dashed #e75a97; font-family: Courier New; font-size: 22px; }
+</style>
+</head>
+<body>
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="pedido.html">Pedido</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+<main>
+<h1>Calcula tu pedido</h1>
+<p>Americano ($35) <input type="number" id="americano" value="0" min="0"></p>
+<p>Capuchino ($50) <input type="number" id="capuchino" value="0" min="0"></p>
+<p>Latte ($55) <input type="number" id="latte" value="0" min="0"></p>
+<p>Pastel ($60) <input type="number" id="pastel" value="0" min="0"></p>
+<button onclick="calcular()">Calcular total</button>
+<section>
+    TICKET<hr>
+    Total: <span id="total">$0</span>
+</section>
+</main>
+<script>
+function calcular() {
+    const americano = document.getElementById("americano").value * 35
+    const capuchino = document.getElementById("capuchino").value * 50
+    const latte = document.getElementById("latte").value * 55
+    const pastel = document.getElementById("pastel").value * 60
+    const total = americano + capuchino + latte + pastel
+    document.getElementById("total").innerText = "$" + total
+}
+</script>
+</body>
+</html>

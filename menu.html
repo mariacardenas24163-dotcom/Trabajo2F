@@ -1,0 +1,87 @@
+
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menú - Café 3Potra's</title>
+<style>
+body { margin: 0; background-color: #fff0f5; color: #8b1e55; font-family: Verdana; text-align: center; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding: 15px; background-color: #8b1e55; }
+nav a { color: #8b1e55; background-color: #ffd1e3; padding: 10px 18px; border-radius: 20px; text-decoration: none; }
+nav a:hover { background-color: white; }
+main { max-width: 850px; margin: auto; padding: 20px; }
+button { background-color: #e75a97; color: white; border: none; padding: 10px 18px; border-radius: 20px; cursor: pointer; }
+img { max-width: 100%; border-radius: 12px; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+h1 { grid-column: 1 / -1; }
+main div { background-color: white; padding: 15px; border-radius: 15px; box-shadow: 0px 4px 12px #f7bdd5; }
+</style>
+</head>
+<body>
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="pedido.html">Pedido</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+<main>
+<h1>Nuestro menú</h1>
+<div>
+    <img src="producto1.jpg" alt="Americano">
+    <h3>Americano</h3>
+    <p>Café suave y aromático.</p>
+    <p><b>$35</b></p>
+    <button onclick="meGusta('likes1')">Me gusta </button>
+    <span id="likes1">0</span>
+</div>
+<div>
+    <img src="producto2.jpg" alt="Capuchino">
+    <h3>Capuchino</h3>
+    <p>Con mucha espuma.</p>
+    <p><b>$50</b></p>
+    <button onclick="meGusta('likes2')">Me gusta </button>
+    <span id="likes2">0</span>
+</div>
+<div>
+    <img src="producto3.jpg" alt="Latte">
+    <h3>Latte</h3>
+    <p>Cremoso y ligero.</p>
+    <p><b>$55</b></p>
+    <button onclick="meGusta('likes3')">Me gusta </button>
+    <span id="likes3">0</span>
+</div>
+<div>
+    <img src="producto4.jpg" alt="Pastel de chocolate">
+    <h3>Pastel de chocolate</h3>
+    <p>Húmedo y casero.</p>
+    <p><b>$60</b></p>
+    <button onclick="meGusta('likes4')">Me gusta </button>
+    <span id="likes4">0</span>
+</div>
+<div>
+    <img src="producto5.jpg" alt="Cheesecake">
+    <h3>Cheesecake</h3>
+    <p>Con salsa de fresa.</p>
+    <p><b>$65</b></p>
+    <button onclick="meGusta('likes5')">Me gusta </button>
+    <span id="likes5">0</span>
+</div>
+<div>
+    <img src="producto6.jpg" alt="Galletas">
+    <h3>Galletas</h3>
+    <p>Recién horneadas.</p>
+    <p><b>$30</b></p>
+    <button onclick="meGusta('likes6')">Me gusta </button>
+    <span id="likes6">0</span>
+</div>
+
+</main>
+<script>
+function meGusta(id) {
+    const contador = document.getElementById(id)
+    contador.innerText = Number(contador.innerText) + 1
+}
+</script>
+</body>
+</html>

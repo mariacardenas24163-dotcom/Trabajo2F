@@ -1,0 +1,51 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nosotros - Café 3Potra's</title>
+<style>
+body { margin: 0; background-color: #fff0f5; color: #8b1e55; font-family: Verdana; text-align: center; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding: 15px; background-color: #8b1e55; }
+nav a { color: #8b1e55; background-color: #ffd1e3; padding: 10px 18px; border-radius: 20px; text-decoration: none; }
+nav a:hover { background-color: white; }
+main { max-width: 850px; margin: auto; padding: 20px; }
+button { background-color: #e75a97; color: white; border: none; padding: 10px 18px; border-radius: 20px; cursor: pointer; }
+ul { display: inline-block; text-align: left; }
+img { width: 240px; max-width: 100%; margin: 8px; border-radius: 12px; transition: 0.3s; }
+img:hover { transform: scale(1.05); }
+</style>
+</head>
+<body>
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="pedido.html">Pedido</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+<main>
+<h1>Nuestra historia</h1>
+<p>Café 3Potra's nació como un pequeño negocio familiar con la receta de café de nuestras abuelas.</p>
+<p>Hoy seguimos preparando cada taza y cada postre con el mismo cariño.</p>
+<h2>Valores</h2>
+<ul><li>Calidad</li><li>Amabilidad</li><li>Limpieza</li></ul>
+<h2>Conoce el lugar</h2>
+<img src="foto1.jpg" alt="Foto 1">
+<img src="foto2.jpg" alt="Foto 2">
+<img src="foto3.jpg" alt="Foto 3">
+<h2>CEOs</h2>
+<img id="principal" src="ceos1.jpg" alt="Foto de las CEOs"><br>
+<button onclick="cambiar(-1)">Anterior</button>
+<button onclick="cambiar(1)">Siguiente</button>
+</main>
+<script>
+let numero = 1
+
+function cambiar(paso) {
+    numero = numero + paso
+    if (numero > 3) numero = 1
+    if (numero < 1) numero = 3
+    document.getElementById("principal").src = "ceos" + numero + ".jpg"
+}
+</script>
+</body>
+</html>

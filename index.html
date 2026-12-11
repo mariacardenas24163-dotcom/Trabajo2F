@@ -1,0 +1,55 @@
+
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio - Café 3Potra's</title>
+<style>
+body { margin: 0; background-color: #fff0f5; color: #8b1e55; font-family: Verdana; text-align: center; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding: 15px; background-color: #8b1e55; }
+nav a { color: #8b1e55; background-color: #ffd1e3; padding: 10px 18px; border-radius: 20px; text-decoration: none; }
+nav a:hover { background-color: white; }
+main { max-width: 850px; margin: auto; padding: 20px; }
+button { background-color: #e75a97; color: white; border: none; padding: 10px 18px; border-radius: 20px; cursor: pointer; }
+img { max-width: 100%; border-radius: 12px; }
+table { margin: 20px auto; border-collapse: collapse; background-color: white; color: #8b1e55; }
+th, td { border: 1px solid #f4a6c6; padding: 10px 20px; }
+</style>
+</head>
+<body>
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="pedido.html">Pedido</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+<main>
+<img src="logo.svg" alt="Logo de Café 3Potra's" width="220"><br>
+<h1>  Bienvenidos a Café 3Potra's</h1>
+<img src="portada.jpg" alt="Foto de portada">
+<p>El mejor café y postres caseros para empezar bien tu día.</p>
+<table>
+    <tr><th>Día</th><th>Horario</th></tr>
+    <tr><td>Lunes a viernes</td><td>8:00 a 20:00</td></tr>
+    <tr><td>Sábado y domingo</td><td>9:00 a 18:00</td></tr>
+</table>
+<h2>Mini juego: atrapa el café</h2>
+<p>Tazas atrapadas: <span id="puntos">0</span></p>
+<div style="position: relative; width: 260px; height: 200px; margin: auto; background-color: white; border: 3px solid #e75a97; border-radius: 15px;">
+    <button id="taza" onclick="atrapar()" style="position: absolute; left: 100px; top: 70px; font-size: 30px;"></button>
+</div>
+</main>
+<script>
+let puntos = 0
+
+function atrapar() {
+    puntos = puntos + 1
+    document.getElementById("puntos").innerText = puntos
+    const taza = document.getElementById("taza")
+    taza.style.left = Math.random() * 180 + "px"
+    taza.style.top = Math.random() * 130 + "px"
+}
+</script>
+</body>
+</html>
